@@ -13,7 +13,7 @@ pygame.display.set_caption("chip-8")
 CLOCK = pygame.time.Clock()
 
 #sql 
-CON = "***REMOVED***"
+CON = "connection string"  #I used postgres neon db
 
 ROMS = []
 
